@@ -60,6 +60,7 @@ export default function HomePage() {
 
         <Reveal className="hero-visual" delay={0.12}>
           <div className="portrait-frame">
+            <div className="portrait-overline">COMMERCIAL PROFILE <span>UAE · OPEN TO OPPORTUNITIES</span></div>
             <Image
               src="/images/lalman-portrait.webp"
               alt="Lalman wearing a charcoal suit in a warm studio portrait"
@@ -69,12 +70,14 @@ export default function HomePage() {
               className="portrait-image"
             />
             <div className="portrait-index">01 / PROFILE</div>
+            <div className="portrait-side-note">RELATIONSHIPS<br />WITH PURPOSE</div>
             <div className="portrait-caption">
               <span>THE PERSON BEHIND THE WORK</span>
               <span>LALMAN</span>
             </div>
           </div>
           <div className="visual-note"><span className="note-rule" /> A people-first approach to commercial growth.</div>
+          <div className="hero-proofline"><span>01</span><div><strong>Business development</strong><small>Prospecting · Conversion · Follow-through</small></div><span className="proofline-divider" /><div><strong>Customer relationships</strong><small>Listening · Trust · Retention</small></div></div>
         </Reveal>
         <div className="hero-bottom-line"><span>01 — PERSONAL PROFILE</span><span>SCROLL TO DISCOVER <ArrowDown size={13} /></span></div>
       </section>
@@ -103,6 +106,7 @@ export default function HomePage() {
               <p>A snapshot of my individual performance at Skillworld Academy. Personal results and monthly targets are clearly distinguished.</p>
             </div>
           </Reveal>
+          <div className="performance-dashboard-head"><div><span className="dashboard-overline">INDIVIDUAL PERFORMANCE</span><strong>Skillworld Academy</strong></div><div className="dashboard-legend"><span><i className="legend-result" /> Personal result</span><span><i className="legend-target" /> Monthly target</span></div></div>
           <div className="metrics-grid">
             {performance.map((item, index) => (
               <Reveal key={item.label} delay={index * 0.06} className="metric-card">
@@ -145,13 +149,14 @@ export default function HomePage() {
               <p>Two consecutive full-time roles, progressing from retail customer service into B2B and B2C business development.</p>
             </div>
           </Reveal>
+          <div className="timeline-intro"><span>CAREER HISTORY</span><p>Aug 2021 <i /> Jun 2026</p></div>
           <div className="timeline">
             {experience.map((job, index) => (
               <Reveal key={job.company} className="timeline-item" delay={index * 0.08}>
                 <div className="timeline-marker"><span>0{index + 1}</span></div>
                 <div className="timeline-content">
                   <div className="timeline-topline"><span>{job.period}</span><span>{job.location}</span></div>
-                  <div className="job-heading"><div><h3>{job.company}</h3><p className="job-role">{job.role}</p></div><span className="job-type">{job.type}</span></div>
+                  <div className="job-heading"><div><h3>{job.company}</h3><p className="job-role">{job.role}</p></div><div className="job-heading-meta"><span className="job-type">{job.type}</span><span className="job-location-mark">{job.location}</span></div></div>
                   <p className="job-summary">{job.summary}</p>
                   <ul className="job-points">{job.points.map((point) => <li key={point}><span />{point}</li>)}</ul>
                 </div>
