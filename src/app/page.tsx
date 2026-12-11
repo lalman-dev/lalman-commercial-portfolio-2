@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
-import { ArrowDown, ArrowUpRight, Check, Download, Mail, MoveUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Check, Download, Mail, MessageCircle, MoveUpRight, Phone } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { Reveal } from "@/components/reveal";
 import { FloatingWhatsApp } from "@/components/floating-whatsapp";
@@ -195,7 +195,28 @@ export default function HomePage() {
               )}
             </div>
           </Reveal>
-          <div className="contact-aside"><span className="contact-aside-label">BASED IN</span><span>{siteConfig.location}</span><span className="contact-aside-rule" /><span className="contact-aside-label">FOCUS</span><span>Sales · Business Development<br />Customer Relationships · Commercial Operations</span></div>
+          <div className="contact-aside">
+            <span className="contact-aside-label">DIRECT CONTACT</span>
+            <a className="contact-detail-link" href={`mailto:${siteConfig.email}`}>
+              <Mail size={15} aria-hidden="true" />
+              <span>{siteConfig.email}</span>
+            </a>
+            <a className="contact-detail-link" href={`tel:${siteConfig.whatsapp}`}>
+              <Phone size={15} aria-hidden="true" />
+              <span>+971 56 588 7134</span>
+            </a>
+            <a className="contact-detail-link contact-whatsapp-link" href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noreferrer">
+              <MessageCircle size={15} aria-hidden="true" />
+              <span>Message on WhatsApp</span>
+              <MoveUpRight size={12} aria-hidden="true" />
+            </a>
+            <span className="contact-aside-rule" />
+            <span className="contact-aside-label">BASED IN</span>
+            <span>{siteConfig.location}</span>
+            <span className="contact-aside-rule" />
+            <span className="contact-aside-label">FOCUS</span>
+            <span>Sales · Business Development<br />Customer Relationships · Commercial Operations</span>
+          </div>
         </div>
       </section>
 

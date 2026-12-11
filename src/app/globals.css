@@ -148,6 +148,10 @@ h2 { font-family: var(--font-display), Georgia, serif; font-weight: 500; font-si
 .button-light:hover { background: var(--gold); }
 .contact-aside { border-left: 1px solid var(--line-light); padding-left: 25px; display: flex; flex-direction: column; align-items: start; gap: 10px; color: #ded9ce; font-size: 11px; line-height: 1.8; }
 .contact-aside-label { color: var(--gold); font-size: 8px; margin-top: 4px; }
+.contact-detail-link { display: flex; align-items: center; gap: 10px; color: #f3efe6; font-size: 11px; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; transition: color .2s ease; }
+.contact-detail-link svg { flex: 0 0 auto; color: var(--gold); }
+.contact-detail-link:hover { color: var(--gold); }
+.contact-whatsapp-link { margin-top: 2px; }
 .contact-aside-rule { width: 100%; height: 1px; background: var(--line-light); margin: 11px 0; }
 .site-footer { min-height: 95px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 25px; }
 .footer-wordmark { font-size: 16px; }
