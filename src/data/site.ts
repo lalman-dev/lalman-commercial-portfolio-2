@@ -76,21 +76,25 @@ export const performance = [
   {
     value: "100–110%",
     label: "Typical target achievement",
+    kind: "PERSONAL RESULT",
     note: "Individual monthly performance, as reported."
   },
   {
     value: "125–130%",
     label: "Peak target achievement",
+    kind: "PERSONAL RESULT",
     note: "Individual performance during peak periods."
   },
   {
     value: "18–22",
     label: "Monthly subscription target",
+    kind: "MONTHLY TARGET",
     note: "Target range for new paid subscriptions."
   },
   {
     value: "₹3.5–4.5L",
     label: "Monthly revenue target",
+    kind: "MONTHLY TARGET",
     note: "Target value, not a claim of actual revenue generated."
   }
 ] as const;

@@ -24,10 +24,10 @@ export default function HomePage() {
       <section className="hero shell" aria-labelledby="hero-title">
         <div className="hero-copy">
           <Reveal>
-            <div className="eyebrow"><span className="eyebrow-dot" /> COMMERCIAL &amp; BUSINESS GROWTH</div>
-            <h1 id="hero-title">Building relationships.<br /><em>Creating opportunities.</em><br />Driving growth.</h1>
+            <div className="eyebrow"><span className="eyebrow-dot" /> SALES · BUSINESS DEVELOPMENT · CLIENT RELATIONSHIPS</div>
+            <h1 id="hero-title">Business development.<br /><em>Customer relationships.</em><br />Commercial growth.</h1>
             <p className="hero-description">
-              I bring together business development, sales and customer engagement — with a practical focus on understanding people, building trust and moving opportunities forward.
+              Experience across B2B and B2C business development and retail sales, with hands-on work in prospecting, consultative conversations, follow-up, CRM coordination and customer service.
             </p>
             <div className="hero-actions">
               {siteConfig.email ? (
@@ -83,30 +83,30 @@ export default function HomePage() {
         <div className="shell intro-grid">
           <Reveal>
             <SectionLabel number="01">A LITTLE ABOUT ME</SectionLabel>
-            <h2 id="about-title">Commercial progress starts with <em>people.</em></h2>
+            <h2 id="about-title">Commercial work is built on <em>trust and follow-through.</em></h2>
           </Reveal>
           <Reveal className="intro-copy" delay={0.1}>
             <p className="intro-lead">My experience spans business development and retail sales — two environments that have shaped how I communicate, understand customer needs and build lasting professional relationships.</p>
-            <p>At Skillworld Academy, I worked with prospective students and institutions, managed sales conversations and follow-ups, and coordinated the steps from enquiry to enrolment. Earlier, at Max Fashion, I supported customers across multiple clothing categories while contributing to sales and store operations.</p>
-            <p>I value clear communication, thoughtful recommendations and the consistency it takes to earn trust. I am interested in commercial roles where I can contribute, keep learning and grow with a team.</p>
-            <div className="signature-line"><span className="signature-mark">L.</span><span>COMMERCIAL &amp; BUSINESS GROWTH</span></div>
+            <p>At Skillworld Academy, I worked with prospective students and institutions across B2B and B2C conversations, managed follow-ups and coordinated the journey from enquiry to enrolment. Earlier, at Max Fashion, I supported customers across men’s, women’s and children’s clothing while contributing to sales and store operations.</p>
+            <p>My approach is practical: understand the need, communicate the value clearly, address concerns with patience and keep the next step moving. I am interested in sales, business development, customer and client relationships, and commercial coordination roles where I can contribute and grow with a team.</p>
+            <div className="signature-line"><span className="signature-mark" aria-hidden="true" /><span>SALES · BUSINESS DEVELOPMENT · CLIENT RELATIONSHIPS</span></div>
           </Reveal>
         </div>
       </section>
 
-      <section className="performance-section" aria-labelledby="performance-title">
+      <section className="performance-section" id="performance" aria-labelledby="performance-title">
         <div className="shell">
           <Reveal>
             <SectionLabel number="02">PERFORMANCE SNAPSHOT</SectionLabel>
             <div className="performance-heading">
-              <h2 id="performance-title">A focus on <em>measurable progress.</em></h2>
-              <p>Individual performance figures shared from my business development role. Targets and achieved performance are labelled separately.</p>
+              <h2 id="performance-title">Commercial performance, measured with <em>clarity.</em></h2>
+              <p>A snapshot of my individual performance at Skillworld Academy. Personal results and monthly targets are clearly distinguished.</p>
             </div>
           </Reveal>
           <div className="metrics-grid">
             {performance.map((item, index) => (
               <Reveal key={item.label} delay={index * 0.06} className="metric-card">
-                <div className="metric-top"><span>0{index + 1}</span><span className="metric-mark">↗</span></div>
+                <div className="metric-top"><span>0{index + 1}</span><span className="metric-kind">{item.kind}</span></div>
                 <div className="metric-value">{item.value}</div>
                 <h3>{item.label}</h3>
                 <p>{item.note}</p>
@@ -121,8 +121,8 @@ export default function HomePage() {
         <Reveal>
           <SectionLabel number="03">WHAT I BRING</SectionLabel>
           <div className="section-heading-row">
-            <h2 id="expertise-title">A practical mix of <em>commercial skills.</em></h2>
-            <p>Capabilities shaped through day-to-day customer conversations, sales activity and commercial coordination.</p>
+            <h2 id="expertise-title">Commercial capabilities, built through <em>customer-facing work.</em></h2>
+            <p>Capabilities developed through prospecting, customer conversations, retail sales and consistent commercial follow-through.</p>
           </div>
         </Reveal>
         <div className="capability-list">
@@ -141,8 +141,8 @@ export default function HomePage() {
           <Reveal>
             <SectionLabel number="04">PROFESSIONAL JOURNEY</SectionLabel>
             <div className="section-heading-row experience-heading">
-              <h2 id="experience-title">Experience that moves <em>with people.</em></h2>
-              <p>Two consecutive full-time roles across retail and business development.</p>
+              <h2 id="experience-title">A progression across <em>sales and business development.</em></h2>
+              <p>Two consecutive full-time roles, progressing from retail customer service into B2B and B2C business development.</p>
             </div>
           </Reveal>
           <div className="timeline">
@@ -164,7 +164,7 @@ export default function HomePage() {
       <section className="approach-section shell" id="approach" aria-labelledby="approach-title">
         <Reveal>
           <SectionLabel number="05">HOW I WORK</SectionLabel>
-          <div className="approach-header"><h2 id="approach-title">Trust is built in the <em>details.</em></h2><p>The habits I bring to customer conversations and commercial work.</p></div>
+          <div className="approach-header"><h2 id="approach-title">A disciplined approach to <em>commercial relationships.</em></h2><p>The working habits I bring to prospecting, customer conversations and sales execution.</p></div>
         </Reveal>
         <div className="approach-grid">
           {approach.map((item, index) => (
@@ -180,8 +180,8 @@ export default function HomePage() {
           <Reveal>
             <SectionLabel number="06">THE NEXT CONVERSATION</SectionLabel>
             <p className="contact-kicker">GOOD WORK BEGINS WITH A CONVERSATION.</p>
-            <h2 id="contact-title">Let&apos;s create something <em>valuable.</em></h2>
-            <p className="contact-copy">If you are building a team and looking for someone who values customer relationships, commercial discipline and consistent follow-through, I would be glad to connect.</p>
+            <h2 id="contact-title">Let&apos;s discuss how I can <em>contribute.</em></h2>
+            <p className="contact-copy">If you are hiring for sales, business development, client relationships or commercial operations, I would welcome a conversation about where my experience could support your team.</p>
             <div className="contact-actions">
               {siteConfig.email ? (
                 <a className="button button-light" href={`mailto:${siteConfig.email}`}>Send an email <Mail size={16} /></a>

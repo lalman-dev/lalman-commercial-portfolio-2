@@ -7,9 +7,11 @@ import { siteConfig } from "@/data/site";
 
 const links = [
   { href: "#about", label: "About" },
-  { href: "#expertise", label: "Expertise" },
+  { href: "#performance", label: "Performance" },
+  { href: "#expertise", label: "Capabilities" },
   { href: "#experience", label: "Experience" },
-  { href: "#approach", label: "Approach" }
+  { href: "#approach", label: "Approach" },
+  { href: "#contact", label: "Contact" }
 ];
 
 export function SiteHeader() {
